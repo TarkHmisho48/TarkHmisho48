@@ -1,16 +1,37 @@
-## Hi there 👋
+# I'm Tark
 
-<!--
-**TarkHmisho48/TarkHmisho48** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Machine Learning enthusiast** passionate about building intelligent systems and understanding how data shapes decisions.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##Me:
+
+- Build **end-to-end Machine Learning pipelines** — from data preprocessing to deployment
+- Work with **supervised and unsupervised learning** problems  
+- Design **API-based ML systems** using **FastAPI** and **Docker**  
+- Manage and query data efficiently using **PostgreSQL** and **SQL**
+
+---
+
+## Skills I have:
+
+**Languages:** Python, SQL  
+**Frameworks & Tools:** FastAPI, Docker, PostgreSQL  
+**ML & Data Science:** PyTorch, scikit-learn, NumPy, Pandas, Seaborn, Matplotlib  
+
+---
+
+## I'm on:
+
+- Deep learning architectures and optimization with **PyTorch**  
+- Scalable model deployment  
+- Advanced data engineering workflows  
+
+
+---
+
+##  More
+
+[Kaggle](https://www.kaggle.com/tareqhmisho)
+[gmail](tareqh4bz@gmail.com)
+
